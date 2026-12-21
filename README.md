@@ -1,4 +1,4 @@
-![<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/942d9bb8-6495-4f40-acbe-c83b5a94681b" />](banner.png)
+![DisasterGuard Banner](banner.png)
 
 
 #  DisasterGuard
