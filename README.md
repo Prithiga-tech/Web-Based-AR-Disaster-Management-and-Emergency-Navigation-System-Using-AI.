@@ -1,3 +1,6 @@
+![DisasterGuard Banner](banner.png)
+
+
 #  DisasterGuard
 ### AI-Assisted Disaster Management & AR Emergency Navigation System
 
