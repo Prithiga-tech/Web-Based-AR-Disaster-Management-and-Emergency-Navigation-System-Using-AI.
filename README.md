@@ -140,7 +140,7 @@ Location and camera permissions should be handled carefully, and sensitive infor
 - **Course:** Augmented Reality and Virtual Reality
 - **Academic Year:** 2026–2027
 
-## Team Menbers
+## Team Members
 - Prithiga-tech
 - Christina berly
 
